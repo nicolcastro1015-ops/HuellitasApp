@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">HuellitasApp</string>
+
+    <!-- La primera opcion es solo una indicacion: se valida que el usuario elija una especie -->
+    <string-array name="especies">
+        <item>Seleccionar especie</item>
+        <item>Perro</item>
+        <item>Gato</item>
+        <item>Otro</item>
+    </string-array>
+
+    <!-- Opciones del esquema: estado = Disponible | En proceso | Adoptado -->
+    <string-array name="estados">
+        <item>Disponible</item>
+        <item>En proceso</item>
+        <item>Adoptado</item>
+    </string-array>
+</resources>

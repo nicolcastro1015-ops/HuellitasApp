@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spinner: mismo borde que los campos + flecha a la derecha -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/borde_campo" />
+    <item
+        android:width="20dp"
+        android:height="20dp"
+        android:drawable="@drawable/ic_flecha"
+        android:gravity="end|center_vertical"
+        android:right="14dp" />
+</layer-list>

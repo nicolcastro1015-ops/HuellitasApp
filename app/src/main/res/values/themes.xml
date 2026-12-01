@@ -1,0 +1,13 @@
+<resources>
+    <!-- NoActionBar: el titulo de cada pantalla va dentro del layout, como en el diseno -->
+    <style name="Theme.HuellitasApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/boton_principal</item>
+        <item name="colorPrimaryVariant">@color/rosa_oscuro</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/boton_principal</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/fondo</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

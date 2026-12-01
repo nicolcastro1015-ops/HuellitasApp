@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>            <!-- Tarjetas -->
+    <color name="texto">#FF5A3F4C</color>
+    <color name="texto_suave">#FF8C7682</color>
+    <!-- Paleta HuellitasApp -->
+    <color name="fondo">#FFFFF8FB</color>            <!-- Fondo -->
+    <color name="rosa_claro">#FFF5DBE7</color>       <!-- Rosa pastel (avatar, eliminar) -->
+    <color name="borde_tarjeta">#FFEED6E1</color>
+    <color name="borde_campo">#FFDDB8C9</color>
+    <color name="rosa_oscuro">#FFA65078</color>      <!-- Titulos -->
+    <color name="boton_principal">#FFB9688D</color>  <!-- Botones -->
+</resources>
